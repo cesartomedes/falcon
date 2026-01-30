@@ -1,0 +1,23 @@
+# Node modules
+node_modules/
+_dev/node_modules/
+
+# Composer / vendor
+vendor/
+
+# Cache de Prestashop
+var/cache/
+
+# Logs
+*.log
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
+
+# Archivos comprimidos
+*.zip
+
+# Build / assets temporales
+/public/build/
+/dist/
