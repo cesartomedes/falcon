@@ -1,4 +1,4 @@
-# Resolución del carrito en Falcon Theme - PrestaShop 8
+
 
 ## Instalación y compilación básica con Webpack
 
